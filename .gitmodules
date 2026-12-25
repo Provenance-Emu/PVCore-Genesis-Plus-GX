@@ -1,0 +1,3 @@
+[submodule "Sources/libgenesisplus/Genesis-Plus-GX"]
+	path = Sources/libgenesisplus/Genesis-Plus-GX
+	url = https://github.com/Provenance-Emu/Genesis-Plus-GX.git
